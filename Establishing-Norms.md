@@ -31,3 +31,5 @@ How does this group approach work "after hours" (i.e. after normal class hours)?
 What time does this group have daily stand up?
 
  _* In the evening on a day by day basis at our discretion._
+
+**Approved by Pierce Babineaux, Jaron Chretien, Marcus Moritz, Justin Syrett**
