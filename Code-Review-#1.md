@@ -27,4 +27,9 @@ Test specs:
 
 Rendering:
 - practice vertical rendering, like if someone does the cart, do the cart api calls, and build the React components. Then share them to skeleton later
-- 
+
+
+Products: 
+- Only make api calls for the information you are rendering
+  - then when you click the details button, you make another api call for the ONE product and re-render ALL the information for that one product
+  - don't have more information in your calls than you are gong to use
